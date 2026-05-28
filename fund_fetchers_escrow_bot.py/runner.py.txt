@@ -1,0 +1,12 @@
+import asyncio
+from escrow_bot import main as escrow_main
+from rep_bot import main as rep_main
+
+async def main():
+    await asyncio.gather(
+        escrow_main(),
+        rep_main()
+    )
+
+if __name__ == "__main__":
+    asyncio.run(main())
